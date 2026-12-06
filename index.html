@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#123d35">
+<meta name="description" content="Modul pembelajaran interaktif Puasa Benteng Diri untuk Pendidikan Islam Tingkatan 2.">
+<title>Puasa Benteng Diri | Pendidikan Islam Tingkatan 2</title>
+<style>
+:root{--green:#123d35;--green2:#1e6555;--mint:#e9f4ee;--gold:#d6a94d;--cream:#fbfaf5;--ink:#20312c;--muted:#66756f;--white:#fff;--line:#dce7e0;--red:#a33b36;--shadow:0 12px 34px rgba(18,61,53,.09)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}button,input,select,textarea{font:inherit}button{cursor:pointer}.topbar{background:var(--green);color:#fff;padding:13px 5%;display:flex;justify-content:space-between;align-items:center;gap:12px}.brand{font-weight:800;letter-spacing:.2px}.topbar small{opacity:.8}.wrap{max-width:1120px;margin:auto;padding:0 22px}.hero{background:linear-gradient(125deg,#123d35,#26705d);color:white;padding:64px 0 58px;position:relative;overflow:hidden}.hero:after{content:"☾";position:absolute;right:8%;top:-70px;font-size:300px;color:#ffffff0d}.hero-inner{position:relative;z-index:1;max-width:1120px;margin:auto;padding:0 22px}.eyebrow{color:#e7c77e;font-size:.8rem;font-weight:800;letter-spacing:2px;text-transform:uppercase}.hero h1{font-size:clamp(2.2rem,6vw,4.5rem);line-height:1.08;max-width:760px;margin:12px 0}.hero p{max-width:650px;color:#e4eee9;font-size:1.08rem}.pill{display:inline-block;border:1px solid #ffffff55;border-radius:99px;padding:5px 12px;font-size:.82rem;margin:8px 6px 0 0}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.btn{border:0;border-radius:12px;padding:12px 18px;font-weight:750;transition:.2s}.btn:hover{transform:translateY(-2px)}.primary{background:var(--gold);color:#26352d}.secondary{background:#ffffff18;color:white;border:1px solid #ffffff66}.green{background:var(--green);color:white}.light{background:var(--mint);color:var(--green)}.small{padding:8px 12px;font-size:.9rem}.section{padding:48px 0}.section-head{margin-bottom:22px}.section-head .eyebrow{color:var(--green2)}h2{font-size:clamp(1.6rem,4vw,2.25rem);line-height:1.2;margin:5px 0 8px;color:var(--green)}h3{margin:0 0 8px;color:var(--green)}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}.card{background:white;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--shadow)}.card p:last-child{margin-bottom:0}.number{width:36px;height:36px;display:grid;place-items:center;background:var(--mint);color:var(--green);border-radius:11px;font-weight:850;margin-bottom:12px}.notice{background:#fff7e6;border-left:4px solid var(--gold);padding:14px 17px;border-radius:10px;color:#604d26}.arabic{font-family:"Noto Naskh Arabic","Amiri","Traditional Arabic",serif;direction:rtl;text-align:center;font-size:1.7rem;line-height:2.1;color:#173e34;padding:18px;background:#f5faf6;border-radius:14px}.translation{background:#f6f8f5;padding:14px 16px;border-radius:12px;margin-top:12px}.list{padding-left:22px}.list li{padding:4px 0}.tag{font-size:.75rem;font-weight:800;color:var(--green2);background:var(--mint);padding:4px 9px;border-radius:99px}.nav{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line);overflow-x:auto}.navinner{max-width:1120px;margin:auto;padding:9px 22px;display:flex;gap:7px;white-space:nowrap}.nav a{text-decoration:none;color:var(--muted);font-size:.88rem;font-weight:700;padding:8px 11px;border-radius:9px}.nav a:hover{background:var(--mint);color:var(--green)}.studentbar{display:none;background:#e8f3ed;padding:12px 16px;border-radius:12px;margin:18px 0;color:var(--green);font-weight:700;align-items:center;justify-content:space-between;gap:12px}.formrow{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field label{display:block;font-weight:750;margin-bottom:6px}.field input,.field select,.field textarea{width:100%;border:1px solid #cbd9d1;border-radius:10px;padding:12px;background:white}.field textarea{min-height:120px;resize:vertical}.hidden{display:none!important}.feedback{margin-top:12px;padding:12px;border-radius:10px}.good{background:#e6f5e9;color:#205c32}.bad{background:#fff0ee;color:#8a2f2a}.step{border-left:3px solid var(--gold);padding:2px 0 2px 16px;margin:12px 0}.quiz-q{border:1px solid var(--line);border-radius:14px;padding:16px;margin:13px 0;background:#fff}.options{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}.option{background:#f6f8f5;border:1px solid var(--line);border-radius:9px;padding:10px;text-align:left}.option.selected{border-color:var(--green2);background:var(--mint)}.option.correct{border-color:#32945a;background:#e8f7ec}.option.wrong{border-color:#c45a51;background:#fff0ee}.score{font-size:1.3rem;font-weight:850;color:var(--green)}.match-row{display:grid;grid-template-columns:1fr 1.4fr;gap:12px;align-items:center;margin:10px 0}.match-row select{padding:10px;border-radius:9px;border:1px solid var(--line);min-width:0}.result{font-weight:750;margin-top:10px}.footer{background:var(--green);color:#e5eee9;padding:28px 0;margin-top:35px}.footer p{margin:4px 0}.rule{height:1px;background:var(--line);margin:18px 0}.smallnote{font-size:.88rem;color:var(--muted)}@media(max-width:760px){.grid,.grid.three,.formrow{grid-template-columns:1fr}.hero{padding:46px 0}.options{grid-template-columns:1fr}.match-row{grid-template-columns:1fr}.topbar{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="brand">✦ PENDIDIKAN ISLAM</div><small>Tingkatan 2 · Bidang Ibadah</small></div>
+<header class="hero" id="utama"><div class="hero-inner">
+<div class="eyebrow">Modul pembelajaran interaktif</div><h1>Puasa Benteng Diri</h1>
+<p>Kenali maksud, hukum, dalil, syarat, rukun dan amalan puasa. Fahami panduan berpuasa dan uji pengetahuan melalui aktiviti interaktif.</p>
+<span class="pill">Pendidikan Islam</span><span class="pill">Tingkatan 2</span><span class="pill">Bidang Ibadah</span>
+<div class="hero-actions"><a href="#pendaftaran"><button class="btn primary">MULA PEMBELAJARAN →</button></a><a href="#objektif"><button class="btn secondary">Lihat objektif</button></a></div>
+</div></header>
+<main class="wrap">
+<div id="studentBar" class="studentbar"><span id="studentGreeting"></span><button class="btn light small" onclick="changeStudent()">Tukar maklumat</button></div>
+<section class="section" id="objektif"><div class="section-head"><div class="eyebrow">Hala tuju pembelajaran</div><h2>Objektif Pembelajaran</h2><p class="muted">Pada akhir pembelajaran, murid dapat:</p></div>
+<div class="grid three">
+<div class="card"><div class="number">01</div><h3>Menjelaskan</h3><p>Maksud, hukum dan dalil puasa.</p></div>
+<div class="card"><div class="number">02</div><h3>Mengenal pasti</h3><p>Syarat wajib, syarat sah, sunat, rukun, perkara yang membatalkan dan perkara makruh ketika berpuasa.</p></div>
+<div class="card"><div class="number">03</div><h3>Mengamalkan</h3><p>Amalan puasa secara beradab dalam kehidupan seharian.</p></div>
+</div></section>
+<section class="section" id="pendaftaran"><div class="section-head"><div class="eyebrow">Sebelum belajar</div><h2>Pendaftaran Murid</h2><p class="muted">Daftar dahulu untuk membuka kandungan pembelajaran.</p></div>
+<div class="card" id="registerCard"><div class="formrow"><div class="field"><label for="studentName">Nama murid</label><input id="studentName" type="text" maxlength="100" placeholder="Masukkan nama penuh" required></div><div class="field"><label for="studentClass">Kelas</label><select id="studentClass"><option value="">Pilih kelas</option><option>2 Bukhari</option><option>2 Maturidi</option><option>2 Ghazali</option></select></div></div>
+<p class="smallnote">Pilih kelas anda dengan betul sebelum mendaftar.</p>
+<button class="btn green" id="registerBtn" onclick="registerStudent()">DAFTAR & MULA BELAJAR</button><div id="registerFeedback" aria-live="polite"></div></div>
+</section>
+<div id="learning" class="hidden">
+<nav class="nav"><div class="navinner"><a href="#pengenalan">Pengenalan</a><a href="#dalil">Dalil</a><a href="#syarat">Syarat</a><a href="#sunat">Sunat</a><a href="#rukun">Rukun</a><a href="#batal">Membatalkan</a><a href="#makruh">Makruh</a><a href="#aktiviti">Aktiviti</a><a href="#kuiz">Kuiz</a></div></nav>
+<section class="section" id="pengenalan"><div class="section-head"><div class="eyebrow">01 · Asas puasa</div><h2>1.0 Maksud, Hukum dan Dalil Puasa</h2></div>
+<div class="grid">
+<div class="card"><span class="tag">1.1 Maksud Puasa</span><h3 style="margin-top:12px">Dari segi bahasa</h3><p>Menahan diri.</p><div class="rule"></div><h3>Dari segi istilah</h3><p>Menahan diri daripada perkara yang membatalkan puasa bermula dari terbit fajar sehingga terbenam matahari dengan syarat-syarat tertentu dan disertai dengan niat puasa.</p></div>
+<div class="card"><span class="tag">1.2 Hukum Puasa</span><h3 style="margin-top:12px">Hukum berpuasa pada bulan Ramadan</h3><p>Hukum berpuasa pada bulan Ramadan adalah <strong>wajib</strong> bagi setiap individu Muslim.</p></div>
+</div></section>
+<section class="section" id="dalil"><div class="section-head"><div class="eyebrow">02 · Dalil naqli</div><h2>1.3 Dalil Puasa</h2></div>
+<div class="card"><span class="tag">1. Firman Allah SWT</span><div class="arabic">يَا أَيُّهَا الَّذِينَ آمَنُوا كُتِبَ عَلَيْكُمُ الصِّيَامُ كَمَا كُتِبَ عَلَى الَّذِينَ مِنْ قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ</div><p><strong>Sumber:</strong> Surah al-Baqarah, 2:183</p><div class="translation"><strong>Maksud:</strong><br>Wahai orang-orang yang beriman! Kamu diwajibkan berpuasa sebagaimana diwajibkan atas orang-orang yang dahulu daripada kamu, supaya kamu bertakwa.</div></div>
+<div class="card" style="margin-top:16px"><span class="tag">2. Hadis daripada Abu Hurairah RA</span><div class="arabic">صُومُوا لِرُؤْيَتِهِ وَأَفْطِرُوا لِرُؤْيَتِهِ</div><p><strong>Sumber:</strong> (Muttafaq Alaih)</p><div class="translation"><strong>Maksud:</strong><br>Berpuasalah kamu kerana melihat (anak bulan Ramadan) dan berbukalah kamu kerana melihat (anak bulan Syawal).</div></div>
+</section>
+<section class="section" id="syarat"><div class="section-head"><div class="eyebrow">03 · Syarat</div><h2>2.0 Syarat Wajib Puasa</h2><p class="muted">Terdapat 5 syarat wajib puasa:</p></div>
+<div class="grid">
+<div class="card"><div class="number">1</div><h3>Islam</h3><p>Bukan kafir.</p></div><div class="card"><div class="number">2</div><h3>Baligh</h3><p>Bukan kanak-kanak.</p></div><div class="card"><div class="number">3</div><h3>Berakal</h3><p>Tidak gila.</p></div>
+<div class="card"><div class="number">4</div><h3>Tidak uzur syarie yang menghalangnya berpuasa</h3><ul class="list"><li>Haid atau nifas.</li><li>Gila walaupun seketika.</li><li>Pitam sepanjang hari.</li></ul></div>
+<div class="card"><div class="number">5</div><h3>Tidak uzur syarie yang mengharuskan berbuka puasa</h3><ul class="list"><li>Musafir.</li><li>Sakit yang memudaratkan.</li><li>Orang tua atau pesakit yang tiada harapan untuk sembuh.</li></ul></div></div>
+<div class="section-head" style="margin-top:38px"><h2>3.0 Syarat Sah Puasa</h2><p class="muted">Terdapat 3 syarat sah puasa:</p></div>
+<div class="grid three"><div class="card"><div class="number">1</div><h3>Islam</h3><p>Bukan kafir.</p></div><div class="card"><div class="number">2</div><h3>Mumayyiz</h3></div><div class="card"><div class="number">3</div><h3>Tidak uzur syarie yang menghalang berpuasa</h3><ul class="list"><li>Haid atau nifas.</li><li>Gila walau</li><li>Pitam sepanjang hari.</li></ul></div></div>
+</section>
+<section class="section" id="sunat"><div class="section-head"><div class="eyebrow">04 · Amalan sunat</div><h2>4.0 Sunat Puasa</h2><p class="muted">Amalan sunat puasa dibahagikan kepada tiga bahagian:</p></div>
+<div class="card"><h3>4.1 Ketika Sahur</h3><ul class="list"><li>Bersahur.</li><li>Melewatkan sahur.</li><li>Mandi wajib sebelum fajar jika berjunub.</li></ul></div>
+<div class="card" style="margin-top:14px"><h3>4.2 Ketika Berbuka</h3><ul class="list"><li>Bersegera untuk berbuka.</li><li>Mendahulukan kurma, air atau makanan manis ketika berbuka.</li><li>Membaca doa berbuka puasa.</li></ul><h3 style="margin-top:20px">Doa berbuka puasa</h3><div class="arabic">اللَّهُمَّ لَكَ صُمْتُ، وَعَلَى رِزْقِكَ أَفْطَرْتُ، ذَهَبَ الظَّمَأُ، وَابْتَلَّتِ الْعُرُوقُ، وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللَّهُ</div><div class="translation"><strong>Maksud:</strong><br>Ya Allah, kerana-Mu aku berpuasa, dengan rezeki-Mu aku berbuka, hilang dahaga dan basah urat saraf dan tetaplah pahala dengan izin-Mu.</div><p>4. Menjamu orang lain berbuka puasa walau hanya dengan sebiji kurma atau seteguk air.</p></div>
+<div class="card" style="margin-top:14px"><h3>4.3 Ibadah Ketika Waktu Siang dan Malam</h3><ul class="list"><li>Membaca al-Quran.</li><li>Berzikir, berselawat dan berdoa.</li><li>Bersedekah.</li><li>Beriktikaf di masjid, terutama pada sepuluh hari terakhir Ramadan.</li><li>Menahan lidah daripada perkara yang haram seperti mengumpat dan berbohong.</li><li>Menahan diri daripada perbuatan yang memberahikan seperti menonton video lucah dan melihat bukan mahram tanpa sebab.</li><li>Solat sunat tarawih dan witir (waktu malam sahaja).</li></ul></div>
+</section>
+<section class="section" id="rukun"><div class="section-head"><div class="eyebrow">05 · Rukun puasa</div><h2>5.0 Rukun Puasa</h2><p class="muted">Rukun puasa terbahagi kepada dua perkara:</p></div>
+<div class="grid"><div class="card"><div class="number">1</div><h3>Niat puasa dalam hati.</h3></div><div class="card"><div class="number">2</div><h3>Tidak melakukan perkara yang membatalkan puasa.</h3></div></div>
+<div class="card" style="margin-top:16px"><h3>5.1 Lafaz Niat Puasa</h3><div class="arabic">نَوَيْتُ صَوْمَ غَدٍ عَنْ أَدَاءِ فَرْضِ شَهْرِ رَمَضَانَ هَذِهِ السَّنَةِ لِلَّهِ تَعَالَى</div><div class="translation"><strong>Maksud:</strong><br>Sahaja aku berpuasa esok hari untuk menunaikan fardu Ramadan pada tahun ini kerana Allah Taala.</div></div>
+</section>
+<section class="section" id="batal"><div class="section-head"><div class="eyebrow">06 · Perkara membatalkan</div><h2>6.0 Perkara yang Membatalkan Puasa</h2><p class="muted">Terdapat 9 perkara yang membatalkan puasa:</p></div>
+<div class="grid three">
+<div class="card"><div class="number">1</div>Makan dan minum.</div><div class="card"><div class="number">2</div>Muntah dengan sengaja.</div><div class="card"><div class="number">3</div>Haid atau nifas.</div><div class="card"><div class="number">4</div>Mengeluarkan air mani dengan sengaja.</div><div class="card"><div class="number">5</div>Pitam sepanjang hari.</div><div class="card"><div class="number">6</div>Hilang akal.</div><div class="card"><div class="number">7</div>Memasukkan sesuatu ke dalam anggota badan melalui rongga terbuka.</div><div class="card"><div class="number">8</div>Bersetubuh.</div><div class="card"><div class="number">9</div>Murtad.</div></div>
+</section>
+<section class="section" id="makruh"><div class="section-head"><div class="eyebrow">07 · Perkara makruh</div><h2>7.0 Perkara Makruh Ketika Berpuasa</h2></div>
+<div class="card"><ol class="list"><li>Tidur berlebihan pada siang hari.</li><li>Merasa makanan di lidah tanpa menelannya.</li><li>Berkumur atau memasukkan air ke hidung secara berlebihan.</li><li>Mandi wajib selepas fajar.</li><li>Berbekam.</li><li>Mandi secara berlebihan untuk menyegarkan badan</li><li>Melewatkan berbuka.</li><li>Melakukan permulaan persetubuhan bagi suami isteri.</li></ol></div>
+</section>
+<section class="section" id="aktiviti"><div class="section-head"><div class="eyebrow">08 · Uji kefahaman</div><h2>Aktiviti Interaktif</h2><p class="muted">Jawab setiap aktiviti dan semak maklum balas anda.</p></div>
+<div class="card"><h3>Aktiviti 1: Padanan</h3><p>Padankan istilah dengan maksud yang betul.</p><div id="matching"></div><button class="btn green" onclick="checkMatching()">Semak padanan</button><button class="btn light small" onclick="resetMatching()">Cuba semula</button><div id="matchingResult" class="result"></div></div>
+<div class="card" style="margin-top:16px"><h3>Aktiviti 2: Betul atau Salah</h3><div id="tfArea"></div><button class="btn green" onclick="checkTF()">Semak jawapan</button><button class="btn light small" onclick="renderTF()">Cuba semula</button><div id="tfResult" class="result"></div></div>
+<div class="card" style="margin-top:16px"><h3>Aktiviti 3: Soalan KBAT</h3><p>Farid sedang berpuasa. Pada waktu siang, dia mengajak rakannya mengumpat seorang murid lain. Berdasarkan amalan sunat puasa yang dipelajari, apakah tindakan yang patut dilakukan oleh rakannya? Jelaskan.</p><div class="field"><label for="kbatAnswer">Jawapan anda</label><textarea id="kbatAnswer" placeholder="Tulis jawapan anda di sini..."></textarea></div><button class="btn green" onclick="showKBAT()">Hantar jawapan</button><div id="kbatResult"></div></div>
+</section>
+<section class="section" id="kuiz"><div class="section-head"><div class="eyebrow">09 · Penilaian</div><h2>Kuiz Objektif</h2><p class="muted">10 soalan · 4 pilihan jawapan bagi setiap soalan.</p></div>
+<div id="quizArea"></div><button class="btn green" onclick="submitQuiz()">Hantar kuiz & lihat markah</button><button class="btn light small" onclick="renderQuiz()">Cuba semula</button><div id="quizResult" class="result"></div></section>
+<div class="notice"><strong>Nota pembelajaran:</strong> Kandungan nota dipaparkan berdasarkan bahan pembelajaran yang diberikan. Frasa asal yang tidak lengkap dikekalkan, termasuk “Gila walau” dalam bahagian syarat sah puasa.</div>
+</div>
+</main>
+<footer class="footer"><div class="wrap"><strong>PUASA BENTENG DIRI</strong><p>Pendidikan Islam · Tingkatan 2 · Bidang Ibadah</p><p class="smallnote" style="color:#c8d8d0">Modul pembelajaran interaktif</p></div></footer>
+<script>
+const $=id=>document.getElementById(id);
+// Selepas Web App Google Apps Script diterbitkan, tampal URL /exec di bawah.
+const APPS_SCRIPT_URL = 'TAMPAL_URL_WEB_APP_GOOGLE_APPS_SCRIPT_DI_SINI';
+const ALLOWED_CLASSES = ['2 Bukhari','2 Maturidi','2 Ghazali'];
+let student=null, quizScore=0, sending=false;
+async function sendToSheet(payload){
+ if(!APPS_SCRIPT_URL || APPS_SCRIPT_URL.includes('TAMPAL_URL')) throw new Error('Sambungan Google Sheets belum disediakan. Lengkapkan URL Web App dalam kod index.html dahulu.');
+ const response = await fetch(APPS_SCRIPT_URL, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(payload)});
+ if(!response.ok) throw new Error('Pelayan tidak dapat menerima data. Sila cuba semula.');
+ const result = await response.json();
+ if(!result || result.success !== true) throw new Error(result && result.message ? result.message : 'Data tidak berjaya disimpan.');
+ return result;
+}
+async function registerStudent(){
+ const name=$('studentName').value.trim(), cls=$('studentClass').value;
+ const fb=$('registerFeedback'), btn=$('registerBtn');
+ if(!name||!cls){fb.innerHTML='<div class="feedback bad">Sila masukkan nama dan pilih kelas.</div>';return}
+ if(name.length>100 || !ALLOWED_CLASSES.includes(cls)){fb.innerHTML='<div class="feedback bad">Sila semak nama dan pilihan kelas.</div>';return}
+ if(sending)return; sending=true; btn.disabled=true;btn.textContent='Sedang mendaftar...';
+ try{
+   await sendToSheet({action:'register',name,cls});
+   student={name,cls}; $('registerCard').classList.add('hidden');$('learning').classList.remove('hidden');$('studentBar').style.display='flex';$('studentGreeting').textContent=`Selamat datang, ${name} (${cls})`;
+   fb.innerHTML=''; window.scrollTo({top:$('learning').offsetTop-55,behavior:'smooth'});renderMatching();renderTF();renderQuiz();
+ }catch(err){fb.innerHTML='<div class="feedback bad">'+escapeHTML(err.message||'Pendaftaran tidak berjaya. Sila cuba lagi.')+'</div>'}
+ finally{sending=false;btn.disabled=false;btn.textContent='DAFTAR & MULA BELAJAR'}
+}
+function escapeHTML(value){return String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function changeStudent(){student=null;$('learning').classList.add('hidden');$('studentBar').style.display='none';$('registerCard').classList.remove('hidden');$('registerFeedback').innerHTML='';window.scrollTo({top:$('pendaftaran').offsetTop-20,behavior:'smooth'})}
+const pairs=[['Puasa dari segi bahasa','Menahan diri'],['Hukum puasa Ramadan','Wajib bagi setiap individu Muslim'],['Syarat wajib puasa','Terdapat lima syarat'],['Rukun puasa','Niat dan meninggalkan perkara yang membatalkan'],['Melewatkan sahur','Amalan sunat ketika sahur']];
+function renderMatching(){$('matching').innerHTML=pairs.map((p,i)=>`<div class="match-row"><strong>${p[0]}</strong><select id="m${i}"><option value="">Pilih maksud</option>${pairs.map((x,j)=>`<option value="${j}">${x[1]}</option>`).join('')}</select></div>`).join('');$('matchingResult').textContent=''}
+function checkMatching(){let s=0;pairs.forEach((p,i)=>{if($('m'+i).value==i)s++});$('matchingResult').textContent=`Markah: ${s}/${pairs.length}. ${s===pairs.length?'Tahniah, semua padanan betul.':'Semak semula nota dan cuba lagi.'}`}
+function resetMatching(){renderMatching()}
+const tf=[['Hukum berpuasa pada bulan Ramadan adalah wajib bagi setiap individu Muslim.',true],['Bersahur ialah amalan makruh ketika berpuasa.',false],['Muntah dengan sengaja membatalkan puasa.',true],['Melewatkan sahur ialah amalan sunat.',true],['Solat sunat tarawih dan witir dilakukan pada waktu siang sahaja.',false]];
+function renderTF(){$('tfArea').innerHTML=tf.map((q,i)=>`<div class="quiz-q"><p><strong>${i+1}.</strong> ${q[0]}</p><label><input type="radio" name="tf${i}" value="true"> Betul</label> &nbsp; <label><input type="radio" name="tf${i}" value="false"> Salah</label></div>`).join('');$('tfResult').textContent=''}
+function checkTF(){let s=0;tf.forEach((q,i)=>{let v=document.querySelector(`input[name="tf${i}"]:checked`);if(v&&((v.value==='true')===q[1]))s++});$('tfResult').textContent=`Markah: ${s}/${tf.length}. ${s===tf.length?'Bagus!':'Baca semula nota dan cuba lagi.'}`}
+function showKBAT(){let a=$('kbatAnswer').value.trim();if(!a){$('kbatResult').innerHTML='<div class="feedback bad">Sila tulis jawapan dahulu.</div>';return}$('kbatResult').innerHTML='<div class="feedback good"><strong>Cadangan jawapan:</strong> Rakannya hendaklah menolak ajakan mengumpat dan menahan lidah daripada perkara yang haram seperti mengumpat dan berbohong. Amalan ini disenaraikan dalam ibadah ketika waktu siang dan malam.</div>'}
+const questions=[
+['Apakah maksud puasa dari segi bahasa?',['Menahan diri','Makan dan minum','Berdoa','Bersedekah'],0],
+['Apakah hukum berpuasa pada bulan Ramadan?',['Sunat','Harus','Wajib','Makruh'],2],
+['Surah manakah yang menjadi dalil kewajipan puasa dalam nota?',['Al-Fatihah','Al-Baqarah','Al-Ikhlas','An-Nas'],1],
+['Berapakah syarat wajib puasa?',['Dua','Tiga','Empat','Lima'],3],
+['Yang manakah syarat sah puasa?',['Mumayyiz','Musafir','Bersedekah','Beriktikaf'],0],
+['Antara berikut, yang manakah sunat ketika sahur?',['Melewatkan sahur','Melewatkan berbuka','Tidur berlebihan','Berbekam'],0],
+['Apakah rukun puasa yang pertama?',['Bersahur','Niat puasa dalam hati','Membaca al-Quran','Bersedekah'],1],
+['Yang manakah perkara yang membatalkan puasa?',['Berselawat','Membaca al-Quran','Muntah dengan sengaja','Bersedekah'],2],
+['Solat sunat tarawih dan witir dilakukan pada waktu…',['Pagi','Tengah hari','Petang','Malam'],3],
+['Yang manakah perkara makruh ketika berpuasa berdasarkan nota?',['Bersegera berbuka','Bersahur','Tidur berlebihan pada siang hari','Membaca al-Quran'],2]
+];
+function renderQuiz(){quizScore=0;$('quizResult').textContent='';$('quizArea').innerHTML=questions.map((q,i)=>`<div class="quiz-q" id="qq${i}"><strong>${i+1}. ${q[0]}</strong><div class="options">${q[1].map((o,j)=>`<button type="button" class="option" onclick="selectOption(${i},${j},this)">${String.fromCharCode(65+j)}. ${o}</button>`).join('')}</div><div class="smallnote" id="qfb${i}"></div></div>`).join('');window._answers={}}
+function selectOption(i,j,el){document.querySelectorAll(`#qq${i} .option`).forEach(b=>b.classList.remove('selected'));el.classList.add('selected');window._answers[i]=j}
+function submitQuiz(){let s=0,answered=0;questions.forEach((q,i)=>{let a=window._answers[i];if(a!==undefined){answered++;if(a===q[2]){s++;$('qq'+i).querySelectorAll('.option')[a].classList.add('correct');$('qfb'+i).textContent='Betul!'}else{$('qq'+i).querySelectorAll('.option')[a].classList.add('wrong');$('qq'+i).querySelectorAll('.option')[q[2]].classList.add('correct');$('qfb'+i).textContent='Jawapan betul: '+q[1][q[2]]}}else $('qfb'+i).textContent='Belum dijawab.'});if(answered<questions.length){$('quizResult').textContent=`Anda menjawab ${answered} daripada ${questions.length} soalan. Markah semasa: ${s}/${questions.length}.`;return}s=Number(s);quizScore=s;$('quizResult').innerHTML=`<span class="score">Markah anda: ${s}/10</span><br>${s>=8?'Tahniah! Penguasaan yang baik.':'Teruskan ulang kaji dan cuba lagi.'}`;if(student)sendToSheet({action:'score',name:student.name,cls:student.cls,score:s}).then(()=>{$('quizResult').innerHTML+= '<div class="feedback good">Markah berjaya direkodkan.</div>'}).catch(err=>{$('quizResult').innerHTML+= '<div class="feedback bad">Markah dipaparkan tetapi belum dapat direkodkan: '+escapeHTML(err.message)+'</div>'});}
+</script>
+</body>
+</html>
